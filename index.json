@@ -1,0 +1,67 @@
+{
+    "cloth":[{
+            "id": 1,
+            "Name": "Hoodie",
+            "image": "ACL-SRC-Hoodie-VB-Front-Neu2-removebg-preview.png",
+            "price": 6000,
+            "color": "Ash blue"
+        },
+
+        {
+            "id": 2,
+            "Name": "Hoodie",
+            "image": "/Image/ash-removebg-preview.png",
+            "price": 6000,
+            "color": "Ash"
+        },
+        {
+            "id": 3,
+            "Name": "Hoodie",
+            "image": "/Image/black-removebg-preview.png",
+            "price": 6000,
+            "color": "Black"
+        },
+        {
+            "id": 4,
+            "Name": "Hoodie",
+            "image": "/Image/dark_ash-removebg-preview.png",
+            "price": 6000,
+            "color": "Dark Ash"
+        },
+        {
+            "id": 5,
+            "Name": "Hoodie",
+            "image": "/Image/dark_purple-removebg-preview.png",
+            "price": 6000,
+            "color": "Dark Purple"
+        },
+        {
+            "id": 6,
+            "Name": "Hoodie",
+            "image": "/Image/darkblue-removebg-preview.png",
+            "price": 6000,
+            "color": "Dark Blue"
+        },
+        {
+            "id": 7,
+            "Name": "Hoodie",
+            "image": "/Image/org-removebg-preview.png",
+            "price": 6000,
+            "color": "orange"
+        },
+        {
+            "id": 8,
+            "Name": "Hoodie",
+            "image": "/Image/pink-removebg-preview.png",
+            "price": 6000,
+            "color": "Pink"
+        },
+        {
+            "id": 9,
+            "Name": "Hoodie",
+            "image": "/Image/red-removebg-preview.png",
+            "price": 6000,
+            "color": "Red"
+        }
+    ]
+}
